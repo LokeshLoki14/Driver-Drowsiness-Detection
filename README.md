@@ -207,7 +207,7 @@ Example:
 
 ```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/drowsiness_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
-spring.datasource.username=${DB_USERNAME:root}
+spring.datasource.username=${DB_USERNAME}
 spring.datasource.password=${DB_PASSWORD}
 ```
 
@@ -285,7 +285,7 @@ Example:
 ```properties
 detection.camera-index=0
 detection.ear-threshold=0.25
-detection.mar-threshold=1.10
+detection.mar-threshold=0.80
 detection.frame-threshold=18
 detection.face-model-path=models/haarcascade_frontalface_default.xml
 detection.landmark-model-path=models/lbfmodel.yaml
@@ -308,7 +308,7 @@ These are example project settings. Adjust thresholds and model paths according 
 **Lokesh R**
 Computer Science and Engineering
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/LokeshLoki14
 
 LinkedIn: Add your LinkedIn profile URL here.
 
